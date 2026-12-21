@@ -1,8 +1,8 @@
-49d0979125e4bc8adc32a0dd4beb9636 *DESCRIPTION
-b1f950f520268e14ce16dbae89b1d256 *NAMESPACE
-eea5d9b05956b284a0b9f9531efc87fe *NEWS.md
-d70a9ac4fa20945d34321cda48de6149 *R/RALSA.r
-0518efa4d309e6f835977e7ddc3b8914 *R/common.r
+70a6775f793a78953c489a57552cae4e *DESCRIPTION
+089a0dc3e25ddf1569142d337a7f50ce *NAMESPACE
+d879f063340306e6fe8eb5392b4ad731 *NEWS.md
+b90592d98445218c9cff2ee72729829a *R/RALSA.r
+e0cee288896563eb590fdcfe0189f114 *R/common.r
 6e30b76548ae2cdb98310829f23ae25c *R/lsa.aggregate.vars.r
 b1e1004ac97926ec5306d717b022b9e4 *R/lsa.bench.r
 b737d313747a529f1357a18f7651bad6 *R/lsa.bin.log.reg.r
@@ -23,7 +23,7 @@ e5d4d0b7fa391ce5c799027d636de88c *R/lsa.pcts.means.r
 bbf39c054ec257dc98425cf9b2835ac2 *R/ralsaGUIfailsafe.r
 a21b999f73c57aa33225843f89efe248 *R/zzz.r
 739895260f9ff301723c0ce76b759bf2 *README.md
-6f35fe862ca634fe4cdb849058dc8b58 *inst/shiny/GUI/server.r
+5fd66fbb0cac4eabffaf09aaa5df5209 *inst/shiny/GUI/server.r
 5f6236b618de028d029f028e61010fff *inst/shiny/GUI/startGUI.r
 5c9a50b1055d6bc603dc221199b60e1e *inst/shiny/GUI/ui.r
 fbf22dbe4e616a52387a1cc010522086 *inst/shiny/GUI/www/RALSA_Logo.png

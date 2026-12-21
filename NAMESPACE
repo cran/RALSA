@@ -82,6 +82,7 @@ importFrom(ggplot2,
 )
 importFrom(haven,
   as_factor,
+  meta,
   read_sav
 )
 importFrom(import,from)

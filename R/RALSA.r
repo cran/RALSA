@@ -97,7 +97,7 @@
 #' @importFrom ggplot2 ggplot ggsave geom_line geom_point geom_bar geom_vline scale_fill_manual sym aes geom_errorbar position_dodge theme element_rect element_blank element_line element_text scale_x_discrete scale_y_continuous labs scale_color_manual guides guide_legend expansion facet_wrap geom_tile scale_fill_gradient xlab ylab geom_text scale_y_discrete coord_equal ggtitle annotate .pt geom_hline geom_abline geom_errorbarh
 #' @importFrom rclipboard rclipButton
 #' @importFrom rstudioapi jobRunScript executeCommand
-#' @importFrom haven read_sav as_factor
+#' @importFrom haven read_sav as_factor meta
 #' @importFrom archive archive_extract
 #' @importFrom quantreg rq
 #' @importFrom import from

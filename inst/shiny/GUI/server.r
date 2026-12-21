@@ -1076,9 +1076,12 @@ server <- function(input, output, session) {
     setDT(object)
     setnames(x = object, toupper(names(object)))
     object[ , colnames(object) := lapply(.SD, function(i) {
-      spss.format.string <- attr(x = i, which = "format.spss")
+      spss.format.string <- meta(object[ , IDCNTRY])@format
       start.char <- substr(x = spss.format.string, start = 1, stop = 1)
       var.labels <- attr(x = i, which = "label")
+      if(is.null(var.labels)) {
+        var.labels <- meta(object[ , IDCNTRY])@label
+      }
       var.labels <- gsub(pattern = "\\\\", replacement = "/", x = var.labels)
       var.labels <- gsub(pattern = "\u00e2\u20ac\u2122", replacement = "\\\\'", x = var.labels)
       var.labels <- gsub(pattern = "\u00e2\u0080\u009cA |\u00e2\u0080\u009d|\u00e2\u0080\u009c|\u00e2\u0080\u0099 ", replacement = '"', x = var.labels)

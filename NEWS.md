@@ -1,3 +1,11 @@
+# RALSA v1.7.4 (2026-12-21)
+
+This minimal update fixes a bug that appeared due to updating package `haven` to version 2.6.0 that crashes the `lsa.convert.data` function.
+
+Bug fixes
+
+- The `lsa.convert.data` crashes when converting data from any study and cycle following the update of package `haven` to v2.6.0.
+
 # RALSA v1.7.3 (2026-11-20)
 
 This minimal update fixes a bug that appeared due to updating R to version 4.6.2 and some study cycles received updates in their data.
